@@ -1,0 +1,22 @@
+# Environment files
+.env
+*.env
+.env.local
+
+# Node modules
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Build files
+dist/
+build/
+.next/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,63 @@
+Introduction to Project Management Essentials
+No business, non-profit organization, or other institution can be run effectively without proper
+project management. In recent years, project management has become a well-studied discipline
+of its own, with its own terminology, philosophies and approaches.
+In project management jargon, a project is defined as “a temporary endeavor undertaken to
+create a unique product, service or result.
+Managing multiple projects individually can become unnecessarily inefficient, requiring repeated
+efforts that could be consolidated under a larger program umbrella. Programs allow project
+managers to group together related projects, ancillary programs, and program activities so that
+they can be managed collectively, benefiting from coordinated efforts.
+Organizations will often co-manage projects, programs, subsidiary portfolios, and operations to
+achieve defined strategic objectives. All of these elements are brought together under a single
+portfolio.
+All projects and programs involve some form of operations management. While operations
+management is distinct from project management, the two do interact. Operations management
+safeguards efficient and continuing business operations by optimizing resources to meet demand.
+Operations managers concerns themselves with the processes that transform inputs into outputs.
+Operations Management helps keep our business running smoothly.
+Operations management may become critical at various Development Life Cycle stages.
+Development Life Cycles are the “the phases that are associated with the development of the
+product, service or result” within a project life cycle. The development life cycle may be
+predictive, incremental, adaptive, or hybrid depending upon the nature of the project.
+No project can be executed expertly if the project manager does not have the skills described in
+the PMI Talent Triangle™. The PMI Talent Triangle™ outlines the core competencies needed
+to succeed as a project manager. These competencies are technical project management,
+leadership, and strategic and business management. Technical project management involves
+managing schedules, costs, inputs and deliverables.
+Strategic and business management skills involve keeping in mind the broader strategic goals of
+the organization and ensuring that project decisions support the organization’s overall strategy.
+Strategic and business management skills are likely to necessitate deeper knowledge of the
+subject matter at the core of a business.
+Leadership skills are also an essential element of the PMI triangle because the success of a
+project is dependent on people. The ability to manage people and motivate them to do their best
+work is key. Leadership also involves developing trusting relationships among stakeholders to
+ensure positive program outcomes.
+5
+Introductory Terms
+1. Enterprise Environmental Factors (EEFs)
+conditions, not under the immediate control of the team, that influence, constrain, or
+direct the project, program, or portfolio
+2. Functional Organization
+an organizational structure in which staff is grouped by areas of specialization and the
+project manager has limited authority to assign work and apply resources
+3. Matrix Organization
+Any organizational structure in which the project manager shares responsibility with the
+functional managers for assigning priorities and for directing the work of persons
+assigned to the project
+4. Milestone
+a significant point or event in a project, program, or portfolio
+5. Objective
+an outcome toward which work is to be directed, a strategic position to be achieved, a
+result to be obtained, a product to be produced, or a service to be performed.
+6. Organizational Breakdown Structure
+A hierarchical presentation of the project organization, which illustrates the relationship
+between project activities and the organizational units that will perform those activities
+7. Organizational Process Assets (OPAs)
+plans, processes, policies, procedures, and knowledge bases that are specific to and used
+by the performing organization
+8. Phase Gate
+A review at the end of a phase in which a decision is made to continue to the next phase,
+to continue with modification, or to end a program or project.
+9. Project Life Cycle
+the series of phases that a project passes through form its start to its completion

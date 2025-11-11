@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-dotenv
+google-genai>=1.49.0
+pydantic
+python-multipart
